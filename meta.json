@@ -1,0 +1,31 @@
+{
+ "id": "w175",
+ "repo": "yamaokatesshu-no-shoseki",
+ "repository": "https://github.com/boku-kai/yamaokatesshu-no-shoseki",
+ "title": "山岡鉄舟の書跡",
+ "writer": "山岡鉄舟",
+ "script": "",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Calligraphies_of_Bakumatsu_Sanshu.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Calligraphies_of_Bakumatsu_Sanshu.jpg",
+   "width": 693,
+   "height": 1012,
+   "license": "Public domain",
+   "artist": "Takahashi Deishu(1835 - 1903) 高橋泥舟、Katsu Kaishu(1867 - 1899) 勝海舟、Yamaoka Tesshu(1836 - 1888) 山岡鉄舟",
+   "credit": "Ownership of individual 個人像",
+   "description": "3 Calligraphies of Bakumatsu Sanshu,all of hanging scroll and ink on paper,left Takahashi Deishu,center Katsu Kaishu,right Yamaoka Tesshu 幕末三舟、3幅対、左 高橋泥舟、中央 勝海舟、右 山岡鉄舟",
+   "date": "The end of shogunate,19c 幕末"
+  }
+ ],
+ "books": []
+}
